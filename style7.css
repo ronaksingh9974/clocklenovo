@@ -1,0 +1,57 @@
+body{
+    background-image: url(/BLUE\ 2\ BG.jpg);
+    background-size: cover;
+
+}
+#clock{
+    margin: auto;
+    background: url(/clock\ 1.png) no-repeat;
+    height: 40vh;
+    width: 40vw;
+    background-size: contain;
+
+
+}
+
+#hour{
+    height: 47px;
+    width: 3.5px;
+    background-color: black;
+    position: absolute;
+    top: 16%;
+    left: 38%;
+}
+#minute{
+    height: 60px;
+    width: 3px;
+    background-color: black;
+    position: absolute;
+    top: 14%;
+    left: 38%;
+}
+#second{
+    height: 77px;
+    width: 2px;
+    background-color: black;
+    position: absolute;
+    top: 11%;
+    left: 38%;
+}
+.hand{
+    transform-origin: bottom;
+}
+#A{
+    position: absolute;
+    top: 0%;
+    opacity: 1;
+    font-size: 22px;
+    left: 18%;
+    
+}
+#B{
+    position: absolute;
+    top: 0%;
+    opacity: 1;
+    font-size: 22px;
+    left: 50%;
+}
